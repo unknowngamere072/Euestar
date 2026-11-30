@@ -239,8 +239,8 @@ android {
             dimension = "version"
             isDefault = true
 
-            manifestPlaceholders += mapOf("appNameBase" to "Sakura")
-            resValue("string", "app_name_suffixed", "Sakura")
+            manifestPlaceholders += mapOf("appNameBase" to "Euestar")
+            resValue("string", "app_name_suffixed", "Euestar")
 
             ndk {
                 abiFilters += listOf("arm64-v8a")
@@ -249,8 +249,8 @@ android {
 
         create("optimized") {
             dimension = "version"
-            manifestPlaceholders += mapOf("appNameBase" to "Sakura Optimized")
-            resValue("string", "app_name_suffixed", "Sakura Optimized")
+            manifestPlaceholders += mapOf("appNameBase" to "Euestar Optimized")
+            resValue("string", "app_name_suffixed", "Euestar Optimized")
             applicationId = "org.suyu.suyu_emu.optimized"
 
             externalNativeBuild {
